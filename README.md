@@ -15,7 +15,7 @@ Passionné par le développement et la création, j’aime transformer des idée
 - 🔧 Intéressé par les projets Minecraft (serveurs, plugins, builds, etc.)
 
 ### 🌱 En ce moment
-- Développement de projets liés à **ZEPHYRUS**
+- Développement de projets liés à **ZEPHYRUS** (https://zephyrusmc.com/)
 - Amélioration continue de mes compétences techniques et créatives
 
 ### 🤝 Collaboration
